@@ -1,0 +1,10 @@
+spring:
+    application:
+        name: mongo-rest-example
+    docker:
+        compose:
+            enabled: true
+    data:
+      mongodb:
+          uri: mongodb://root:secret@localhost:27017/mydatabase
+          database: mydatabase
